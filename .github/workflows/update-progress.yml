@@ -7,7 +7,7 @@ on:
       - main
     paths:
       - '**/README.md'
-      - '**/solution.py'
+      - '**/*.py'
       - 'scripts/update_progress.py'
   workflow_dispatch:
 
