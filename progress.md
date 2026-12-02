@@ -1,6 +1,6 @@
 # LeetCode Progress Tracker
 
-> Automatically generated from documented problem solutions in this repository. Do not edit the statistics manually.
+> Automatically generated from documented solutions.
 
 ## Overall Statistics
 
@@ -37,7 +37,6 @@
 
 | Problem | Topic | Difficulty | Date |
 |---|---|---|---|
-| No problems documented yet | — | — | — |
 
 ---
 
