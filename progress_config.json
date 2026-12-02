@@ -1,0 +1,8 @@
+
+{
+  "default_topic_target": 40,
+  "topic_targets": {},
+  "activity_days": 30,
+  "timezone": "Asia/Kolkata",
+  "recent_problems_limit": 10
+}

@@ -8,6 +8,7 @@ on:
     paths:
       - '**/README.md'
       - '**/*.py'
+      - 'progress_config.json'
       - 'scripts/update_progress.py'
   workflow_dispatch:
 
@@ -25,6 +26,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
