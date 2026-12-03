@@ -6,10 +6,10 @@
 
 | Metric | Count |
 |---|---:|
-| Easy | 2 (40.0%) |
-| Medium | 3 (60.0%) |
+| Easy | 2 (33.3%) |
+| Medium | 4 (66.7%) |
 | Hard | 0 (0.0%) |
-| **Total Solved** | **5** |
+| **Total Solved** | **6** |
 
 ## Topic-wise Progress
 
@@ -17,7 +17,7 @@
 
 | Topic | Solved | Target | Completion | Progress |
 |---|---:|---:|---:|---|
-| Arrays & Hashing | 5 | 40 | 12.5% | `███░░░░░░░░░░░░░░░░░` |
+| Arrays & Hashing | 6 | 40 | 15.0% | `███░░░░░░░░░░░░░░░░░` |
 | Two Pointers | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 | Sliding Window | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 | Stack | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -38,21 +38,22 @@
 
 | Difficulty | Problems | Distribution |
 |---|---:|---:|
-| Easy | 2 | 40.0% |
-| Medium | 3 | 60.0% |
+| Easy | 2 | 33.3% |
+| Medium | 4 | 66.7% |
 | Hard | 0 | 0.0% |
 
 ```mermaid
 pie showData
     title "Solutions by Difficulty"
     "Easy" : 2
-    "Medium" : 3
+    "Medium" : 4
 ```
 
 ## Recently Solved Problems
 
 | Problem | Topic | Difficulty | Date |
 |---|---|---|---|
+| [Majority Element II](01-arrays-and-hashing/229-majority-element-ii/README.md) | Arrays & Hashing | Medium | 2026-12-03 |
 | [Best Time to Buy and Sell Stock](01-arrays-and-hashing/121-best-time-to-buy-and-sell-stock/README.md) | Arrays & Hashing | Easy | 2026-12-03 |
 | [Longest Consecutive Sequence](01-arrays-and-hashing/128-longest-consecutive-sequence/README.md) | Arrays & Hashing | Medium | 2026-12-03 |
 | [Product of Array Except Self](01-arrays-and-hashing/238-product-of-array-except-self/README.md) | Arrays & Hashing | Medium | 2026-12-03 |
@@ -66,7 +67,7 @@ pie showData
 | Current Streak | 2 days |
 | Longest Streak | 2 days |
 | Total Active Days | 2 |
-| Problems in Last 30 Days | 5 |
+| Problems in Last 30 Days | 6 |
 
 > Activity is based on the original Git addition date of each solution file, using Asia/Kolkata. Each problem contributes once. Workflow-generated commits are excluded.
 
@@ -76,8 +77,8 @@ pie showData
 xychart-beta
     title "Daily Solved Problems"
     x-axis ["11-04", "11-05", "11-06", "11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03"]
-    y-axis "Problems" 0 --> 4
-    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 4]
+    y-axis "Problems" 0 --> 5
+    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 5]
 ```
 
 ---
