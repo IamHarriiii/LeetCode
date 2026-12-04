@@ -6,10 +6,10 @@
 
 | Metric | Count |
 |---|---:|
-| Easy | 3 (33.3%) |
-| Medium | 5 (55.6%) |
-| Hard | 1 (11.1%) |
-| **Total Solved** | **9** |
+| Easy | 4 (40.0%) |
+| Medium | 5 (50.0%) |
+| Hard | 1 (10.0%) |
+| **Total Solved** | **10** |
 
 ## Topic-wise Progress
 
@@ -18,7 +18,7 @@
 | Topic | Solved | Target | Completion | Progress |
 |---|---:|---:|---:|---|
 | Arrays & Hashing | 9 | 40 | 22.5% | `█████░░░░░░░░░░░░░░░` |
-| Two Pointers | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
+| Two Pointers | 1 | 40 | 2.5% | `█░░░░░░░░░░░░░░░░░░░` |
 | Sliding Window | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 | Stack | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 | Binary Search | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -38,14 +38,14 @@
 
 | Difficulty | Problems | Distribution |
 |---|---:|---:|
-| Easy | 3 | 33.3% |
-| Medium | 5 | 55.6% |
-| Hard | 1 | 11.1% |
+| Easy | 4 | 40.0% |
+| Medium | 5 | 50.0% |
+| Hard | 1 | 10.0% |
 
 ```mermaid
 pie showData
     title "Solutions by Difficulty"
-    "Easy" : 3
+    "Easy" : 4
     "Medium" : 5
     "Hard" : 1
 ```
@@ -54,6 +54,7 @@ pie showData
 
 | Problem | Topic | Difficulty | Date |
 |---|---|---|---|
+| [Merge Strings Alternately](02-two-pointers/1768-merge-strings-alternately/README.md) | Two Pointers | Easy | 2026-12-04 |
 | [Find Closest Number to Zero](01-arrays-and-hashing/2239-find-closest-number-to-zero/README.md) | Arrays & Hashing | Easy | 2026-12-04 |
 | [First Missing Positive](01-arrays-and-hashing/41-first-missing-positive/README.md) | Arrays & Hashing | Hard | 2026-12-04 |
 | [Majority Element II](01-arrays-and-hashing/229-majority-element-ii/README.md) | Arrays & Hashing | Medium | 2026-12-03 |
@@ -71,7 +72,7 @@ pie showData
 | Current Streak | 3 days |
 | Longest Streak | 3 days |
 | Total Active Days | 3 |
-| Problems in Last 30 Days | 9 |
+| Problems in Last 30 Days | 10 |
 
 > Activity is based on the original Git addition date of each solution file, using Asia/Kolkata. Each problem contributes once. Workflow-generated commits are excluded.
 
@@ -82,7 +83,7 @@ xychart-beta
     title "Daily Solved Problems"
     x-axis ["11-05", "11-06", "11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04"]
     y-axis "Problems" 0 --> 6
-    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 2]
+    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 3]
 ```
 
 ---
