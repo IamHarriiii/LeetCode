@@ -6,10 +6,10 @@
 
 | Metric | Count |
 |---|---:|
-| Easy | 5 (41.7%) |
-| Medium | 6 (50.0%) |
-| Hard | 1 (8.3%) |
-| **Total Solved** | **12** |
+| Easy | 6 (46.2%) |
+| Medium | 6 (46.2%) |
+| Hard | 1 (7.7%) |
+| **Total Solved** | **13** |
 
 ## Topic-wise Progress
 
@@ -18,7 +18,7 @@
 | Topic | Solved | Target | Completion | Progress |
 |---|---:|---:|---:|---|
 | Arrays & Hashing | 9 | 40 | 22.5% | `█████░░░░░░░░░░░░░░░` |
-| Two Pointers | 2 | 40 | 5.0% | `█░░░░░░░░░░░░░░░░░░░` |
+| Two Pointers | 3 | 40 | 7.5% | `██░░░░░░░░░░░░░░░░░░` |
 | Sliding Window | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 | Stack | 1 | 40 | 2.5% | `█░░░░░░░░░░░░░░░░░░░` |
 | Binary Search | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -38,14 +38,14 @@
 
 | Difficulty | Problems | Distribution |
 |---|---:|---:|
-| Easy | 5 | 41.7% |
-| Medium | 6 | 50.0% |
-| Hard | 1 | 8.3% |
+| Easy | 6 | 46.2% |
+| Medium | 6 | 46.2% |
+| Hard | 1 | 7.7% |
 
 ```mermaid
 pie showData
     title "Solutions by Difficulty"
-    "Easy" : 5
+    "Easy" : 6
     "Medium" : 6
     "Hard" : 1
 ```
@@ -54,16 +54,16 @@ pie showData
 
 | Problem | Topic | Difficulty | Date |
 |---|---|---|---|
+| [Reverse String](02-two-pointers/344-reverse-string/README.md) | Two Pointers | Easy | 2026-12-05 |
 | [Resulting String After Adjacent Removals](04-stack/3561-resulting-string-after-adjacent-removals/README.md) | Stack | Medium | 2026-12-05 |
-| [First Matching Character From Both Ends](02-two-pointers/3884-first-matching-character-from-both-ends/README.md) | Two Pointers | Easy | 2026-12-04 |
 | [Merge Strings Alternately](02-two-pointers/1768-merge-strings-alternately/README.md) | Two Pointers | Easy | 2026-12-04 |
-| [Find Closest Number to Zero](01-arrays-and-hashing/2239-find-closest-number-to-zero/README.md) | Arrays & Hashing | Easy | 2026-12-04 |
+| [First Matching Character From Both Ends](02-two-pointers/3884-first-matching-character-from-both-ends/README.md) | Two Pointers | Easy | 2026-12-04 |
 | [First Missing Positive](01-arrays-and-hashing/41-first-missing-positive/README.md) | Arrays & Hashing | Hard | 2026-12-04 |
-| [Majority Element II](01-arrays-and-hashing/229-majority-element-ii/README.md) | Arrays & Hashing | Medium | 2026-12-03 |
-| [Best Time to Buy and Sell Stock](01-arrays-and-hashing/121-best-time-to-buy-and-sell-stock/README.md) | Arrays & Hashing | Easy | 2026-12-03 |
+| [Find Closest Number to Zero](01-arrays-and-hashing/2239-find-closest-number-to-zero/README.md) | Arrays & Hashing | Easy | 2026-12-04 |
 | [Longest Consecutive Sequence](01-arrays-and-hashing/128-longest-consecutive-sequence/README.md) | Arrays & Hashing | Medium | 2026-12-03 |
-| [Subarray Sum Equals K](01-arrays-and-hashing/560-subarray-sum-equals-k/README.md) | Arrays & Hashing | Medium | 2026-12-03 |
 | [Product of Array Except Self](01-arrays-and-hashing/238-product-of-array-except-self/README.md) | Arrays & Hashing | Medium | 2026-12-03 |
+| [Subarray Sum Equals K](01-arrays-and-hashing/560-subarray-sum-equals-k/README.md) | Arrays & Hashing | Medium | 2026-12-03 |
+| [Best Time to Buy and Sell Stock II](01-arrays-and-hashing/122-best-time-to-buy-and-sell-stock-ii/README.md) | Arrays & Hashing | Medium | 2026-12-03 |
 
 ## Streak & Activity
 
@@ -72,7 +72,7 @@ pie showData
 | Current Streak | 4 days |
 | Longest Streak | 4 days |
 | Total Active Days | 4 |
-| Problems in Last 30 Days | 12 |
+| Problems in Last 30 Days | 13 |
 
 > Activity is based on the original Git addition date of each solution file, using Asia/Kolkata. Each problem contributes once. Workflow-generated commits are excluded.
 
@@ -83,7 +83,7 @@ xychart-beta
     title "Daily Solved Problems"
     x-axis ["11-06", "11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05"]
     y-axis "Problems" 0 --> 6
-    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 4, 1]
+    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 4, 2]
 ```
 
 ---
