@@ -6,10 +6,10 @@
 
 | Metric | Count |
 |---|---:|
-| Easy | 8 (50.0%) |
-| Medium | 7 (43.8%) |
-| Hard | 1 (6.2%) |
-| **Total Solved** | **16** |
+| Easy | 9 (52.9%) |
+| Medium | 7 (41.2%) |
+| Hard | 1 (5.9%) |
+| **Total Solved** | **17** |
 
 ## Topic-wise Progress
 
@@ -18,7 +18,7 @@
 | Topic | Solved | Target | Completion | Progress |
 |---|---:|---:|---:|---|
 | Arrays & Hashing | 11 | 40 | 27.5% | `██████░░░░░░░░░░░░░░` |
-| Two Pointers | 4 | 40 | 10.0% | `██░░░░░░░░░░░░░░░░░░` |
+| Two Pointers | 5 | 40 | 12.5% | `███░░░░░░░░░░░░░░░░░` |
 | Sliding Window | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 | Stack | 1 | 40 | 2.5% | `█░░░░░░░░░░░░░░░░░░░` |
 | Binary Search | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -38,14 +38,14 @@
 
 | Difficulty | Problems | Distribution |
 |---|---:|---:|
-| Easy | 8 | 50.0% |
-| Medium | 7 | 43.8% |
-| Hard | 1 | 6.2% |
+| Easy | 9 | 52.9% |
+| Medium | 7 | 41.2% |
+| Hard | 1 | 5.9% |
 
 ```mermaid
 pie showData
     title "Solutions by Difficulty"
-    "Easy" : 8
+    "Easy" : 9
     "Medium" : 7
     "Hard" : 1
 ```
@@ -54,6 +54,7 @@ pie showData
 
 | Problem | Topic | Difficulty | Date |
 |---|---|---|---|
+| [Merge Sorted Array](02-two-pointers/88-merge-sorted-array/README.md) | Two Pointers | Easy | 2026-12-06 |
 | [Roman to Integer](01-arrays-and-hashing/13-roman-to-integer/README.md) | Arrays & Hashing | Easy | 2026-12-06 |
 | [Integer to Roman](01-arrays-and-hashing/12-integer-to-roman/README.md) | Arrays & Hashing | Medium | 2026-12-06 |
 | [Reverse String](02-two-pointers/344-reverse-string/README.md) | Two Pointers | Easy | 2026-12-05 |
@@ -63,7 +64,6 @@ pie showData
 | [Merge Strings Alternately](02-two-pointers/1768-merge-strings-alternately/README.md) | Two Pointers | Easy | 2026-12-04 |
 | [Find Closest Number to Zero](01-arrays-and-hashing/2239-find-closest-number-to-zero/README.md) | Arrays & Hashing | Easy | 2026-12-04 |
 | [First Missing Positive](01-arrays-and-hashing/41-first-missing-positive/README.md) | Arrays & Hashing | Hard | 2026-12-04 |
-| [Majority Element II](01-arrays-and-hashing/229-majority-element-ii/README.md) | Arrays & Hashing | Medium | 2026-12-03 |
 
 ## Streak & Activity
 
@@ -72,7 +72,7 @@ pie showData
 | Current Streak | 5 days |
 | Longest Streak | 5 days |
 | Total Active Days | 5 |
-| Problems in Last 30 Days | 16 |
+| Problems in Last 30 Days | 17 |
 
 > Activity is based on the original Git addition date of each solution file, using Asia/Kolkata. Each problem contributes once. Workflow-generated commits are excluded.
 
@@ -83,7 +83,7 @@ xychart-beta
     title "Daily Solved Problems"
     x-axis ["11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06"]
     y-axis "Problems" 0 --> 6
-    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 4, 3, 2]
+    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 4, 3, 3]
 ```
 
 ---
