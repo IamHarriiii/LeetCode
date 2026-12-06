@@ -6,10 +6,10 @@
 
 | Metric | Count |
 |---|---:|
-| Easy | 7 (46.7%) |
-| Medium | 7 (46.7%) |
-| Hard | 1 (6.7%) |
-| **Total Solved** | **15** |
+| Easy | 8 (50.0%) |
+| Medium | 7 (43.8%) |
+| Hard | 1 (6.2%) |
+| **Total Solved** | **16** |
 
 ## Topic-wise Progress
 
@@ -17,7 +17,7 @@
 
 | Topic | Solved | Target | Completion | Progress |
 |---|---:|---:|---:|---|
-| Arrays & Hashing | 10 | 40 | 25.0% | `█████░░░░░░░░░░░░░░░` |
+| Arrays & Hashing | 11 | 40 | 27.5% | `██████░░░░░░░░░░░░░░` |
 | Two Pointers | 4 | 40 | 10.0% | `██░░░░░░░░░░░░░░░░░░` |
 | Sliding Window | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 | Stack | 1 | 40 | 2.5% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -38,14 +38,14 @@
 
 | Difficulty | Problems | Distribution |
 |---|---:|---:|
-| Easy | 7 | 46.7% |
-| Medium | 7 | 46.7% |
-| Hard | 1 | 6.7% |
+| Easy | 8 | 50.0% |
+| Medium | 7 | 43.8% |
+| Hard | 1 | 6.2% |
 
 ```mermaid
 pie showData
     title "Solutions by Difficulty"
-    "Easy" : 7
+    "Easy" : 8
     "Medium" : 7
     "Hard" : 1
 ```
@@ -54,6 +54,7 @@ pie showData
 
 | Problem | Topic | Difficulty | Date |
 |---|---|---|---|
+| [Roman to Integer](01-arrays-and-hashing/13-roman-to-integer/README.md) | Arrays & Hashing | Easy | 2026-12-06 |
 | [Integer to Roman](01-arrays-and-hashing/12-integer-to-roman/README.md) | Arrays & Hashing | Medium | 2026-12-06 |
 | [Reverse String](02-two-pointers/344-reverse-string/README.md) | Two Pointers | Easy | 2026-12-05 |
 | [Valid Palindrome](02-two-pointers/125-valid-palindrome/README.md) | Two Pointers | Easy | 2026-12-05 |
@@ -63,7 +64,6 @@ pie showData
 | [Find Closest Number to Zero](01-arrays-and-hashing/2239-find-closest-number-to-zero/README.md) | Arrays & Hashing | Easy | 2026-12-04 |
 | [First Missing Positive](01-arrays-and-hashing/41-first-missing-positive/README.md) | Arrays & Hashing | Hard | 2026-12-04 |
 | [Majority Element II](01-arrays-and-hashing/229-majority-element-ii/README.md) | Arrays & Hashing | Medium | 2026-12-03 |
-| [Best Time to Buy and Sell Stock](01-arrays-and-hashing/121-best-time-to-buy-and-sell-stock/README.md) | Arrays & Hashing | Easy | 2026-12-03 |
 
 ## Streak & Activity
 
@@ -72,7 +72,7 @@ pie showData
 | Current Streak | 5 days |
 | Longest Streak | 5 days |
 | Total Active Days | 5 |
-| Problems in Last 30 Days | 15 |
+| Problems in Last 30 Days | 16 |
 
 > Activity is based on the original Git addition date of each solution file, using Asia/Kolkata. Each problem contributes once. Workflow-generated commits are excluded.
 
@@ -83,7 +83,7 @@ xychart-beta
     title "Daily Solved Problems"
     x-axis ["11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06"]
     y-axis "Problems" 0 --> 6
-    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 4, 3, 1]
+    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 4, 3, 2]
 ```
 
 ---
