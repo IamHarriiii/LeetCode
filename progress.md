@@ -6,10 +6,10 @@
 
 | Metric | Count |
 |---|---:|
-| Easy | 10 (52.6%) |
-| Medium | 8 (42.1%) |
-| Hard | 1 (5.3%) |
-| **Total Solved** | **19** |
+| Easy | 10 (50.0%) |
+| Medium | 9 (45.0%) |
+| Hard | 1 (5.0%) |
+| **Total Solved** | **20** |
 
 ## Topic-wise Progress
 
@@ -18,7 +18,7 @@
 | Topic | Solved | Target | Completion | Progress |
 |---|---:|---:|---:|---|
 | Arrays & Hashing | 11 | 40 | 27.5% | `██████░░░░░░░░░░░░░░` |
-| Two Pointers | 7 | 40 | 17.5% | `████░░░░░░░░░░░░░░░░` |
+| Two Pointers | 8 | 40 | 20.0% | `████░░░░░░░░░░░░░░░░` |
 | Sliding Window | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 | Stack | 1 | 40 | 2.5% | `█░░░░░░░░░░░░░░░░░░░` |
 | Binary Search | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -38,15 +38,15 @@
 
 | Difficulty | Problems | Distribution |
 |---|---:|---:|
-| Easy | 10 | 52.6% |
-| Medium | 8 | 42.1% |
-| Hard | 1 | 5.3% |
+| Easy | 10 | 50.0% |
+| Medium | 9 | 45.0% |
+| Hard | 1 | 5.0% |
 
 ```mermaid
 pie showData
     title "Solutions by Difficulty"
     "Easy" : 10
-    "Medium" : 8
+    "Medium" : 9
     "Hard" : 1
 ```
 
@@ -54,25 +54,25 @@ pie showData
 
 | Problem | Topic | Difficulty | Date |
 |---|---|---|---|
-| [Two Sum II - Input Array Is Sorted](02-two-pointers/167-two-sum-ii---input-array-is-sorted/README.md) | Two Pointers | Medium | 2026-12-06 |
+| [3Sum](02-two-pointers/15-3sum/README.md) | Two Pointers | Medium | 2026-12-07 |
 | [Merge Sorted Array](02-two-pointers/88-merge-sorted-array/README.md) | Two Pointers | Easy | 2026-12-06 |
+| [Two Sum II - Input Array Is Sorted](02-two-pointers/167-two-sum-ii---input-array-is-sorted/README.md) | Two Pointers | Medium | 2026-12-06 |
 | [Remove Duplicates from Sorted Array](02-two-pointers/26-remove-duplicates-from-sorted-array/README.md) | Two Pointers | Easy | 2026-12-06 |
 | [Roman to Integer](01-arrays-and-hashing/13-roman-to-integer/README.md) | Arrays & Hashing | Easy | 2026-12-06 |
 | [Integer to Roman](01-arrays-and-hashing/12-integer-to-roman/README.md) | Arrays & Hashing | Medium | 2026-12-06 |
 | [Reverse String](02-two-pointers/344-reverse-string/README.md) | Two Pointers | Easy | 2026-12-05 |
 | [Valid Palindrome](02-two-pointers/125-valid-palindrome/README.md) | Two Pointers | Easy | 2026-12-05 |
 | [Resulting String After Adjacent Removals](04-stack/3561-resulting-string-after-adjacent-removals/README.md) | Stack | Medium | 2026-12-05 |
-| [First Matching Character From Both Ends](02-two-pointers/3884-first-matching-character-from-both-ends/README.md) | Two Pointers | Easy | 2026-12-04 |
 | [Merge Strings Alternately](02-two-pointers/1768-merge-strings-alternately/README.md) | Two Pointers | Easy | 2026-12-04 |
 
 ## Streak & Activity
 
 | Metric | Value |
 |---|---:|
-| Current Streak | 5 days |
-| Longest Streak | 5 days |
-| Total Active Days | 5 |
-| Problems in Last 30 Days | 19 |
+| Current Streak | 6 days |
+| Longest Streak | 6 days |
+| Total Active Days | 6 |
+| Problems in Last 30 Days | 20 |
 
 > Activity is based on the original Git addition date of each solution file, using Asia/Kolkata. Each problem contributes once. Workflow-generated commits are excluded.
 
@@ -81,9 +81,9 @@ pie showData
 ```mermaid
 xychart-beta
     title "Daily Solved Problems"
-    x-axis ["11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06"]
+    x-axis ["11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07"]
     y-axis "Problems" 0 --> 6
-    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 4, 3, 5]
+    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 4, 3, 5, 1]
 ```
 
 ---
