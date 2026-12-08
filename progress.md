@@ -6,10 +6,10 @@
 
 | Metric | Count |
 |---|---:|
-| Easy | 14 (46.7%) |
-| Medium | 14 (46.7%) |
-| Hard | 2 (6.7%) |
-| **Total Solved** | **30** |
+| Easy | 14 (45.2%) |
+| Medium | 15 (48.4%) |
+| Hard | 2 (6.5%) |
+| **Total Solved** | **31** |
 
 ## Topic-wise Progress
 
@@ -17,7 +17,7 @@
 
 | Topic | Solved | Target | Completion | Progress |
 |---|---:|---:|---:|---|
-| Arrays & Hashing | 11 | 40 | 27.5% | `██████░░░░░░░░░░░░░░` |
+| Arrays & Hashing | 12 | 40 | 30.0% | `██████░░░░░░░░░░░░░░` |
 | Two Pointers | 14 | 40 | 35.0% | `███████░░░░░░░░░░░░░` |
 | Sliding Window | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 | Stack | 5 | 40 | 12.5% | `███░░░░░░░░░░░░░░░░░` |
@@ -38,15 +38,15 @@
 
 | Difficulty | Problems | Distribution |
 |---|---:|---:|
-| Easy | 14 | 46.7% |
-| Medium | 14 | 46.7% |
-| Hard | 2 | 6.7% |
+| Easy | 14 | 45.2% |
+| Medium | 15 | 48.4% |
+| Hard | 2 | 6.5% |
 
 ```mermaid
 pie showData
     title "Solutions by Difficulty"
     "Easy" : 14
-    "Medium" : 14
+    "Medium" : 15
     "Hard" : 2
 ```
 
@@ -54,16 +54,16 @@ pie showData
 
 | Problem | Topic | Difficulty | Date |
 |---|---|---|---|
-| [Baseball Game](04-stack/682-baseball-game/README.md) | Stack | Easy | 2026-12-08 |
+| [Minimum Average Difference](01-arrays-and-hashing/2256-minimum-average-difference/README.md) | Arrays & Hashing | Medium | 2026-12-08 |
 | [Implement Queue using Stacks](04-stack/232-implement-queue-using-stacks/README.md) | Stack | Easy | 2026-12-08 |
-| [Min Stack](04-stack/155-min-stack/README.md) | Stack | Medium | 2026-12-08 |
 | [Implement Stack using Queues](04-stack/225-implement-stack-using-queues/README.md) | Stack | Easy | 2026-12-08 |
-| [Boats to Save People](02-two-pointers/881-boats-to-save-people/README.md) | Two Pointers | Medium | 2026-12-07 |
-| [Valid Palindrome II](02-two-pointers/680-valid-palindrome-ii/README.md) | Two Pointers | Easy | 2026-12-07 |
+| [Min Stack](04-stack/155-min-stack/README.md) | Stack | Medium | 2026-12-08 |
+| [Baseball Game](04-stack/682-baseball-game/README.md) | Stack | Easy | 2026-12-08 |
 | [3Sum](02-two-pointers/15-3sum/README.md) | Two Pointers | Medium | 2026-12-07 |
-| [4Sum](02-two-pointers/18-4sum/README.md) | Two Pointers | Medium | 2026-12-07 |
-| [Trapping Rain Water](02-two-pointers/42-trapping-rain-water/README.md) | Two Pointers | Hard | 2026-12-07 |
+| [Valid Palindrome II](02-two-pointers/680-valid-palindrome-ii/README.md) | Two Pointers | Easy | 2026-12-07 |
 | [Container With Most Water](02-two-pointers/11-container-with-most-water/README.md) | Two Pointers | Medium | 2026-12-07 |
+| [Trapping Rain Water](02-two-pointers/42-trapping-rain-water/README.md) | Two Pointers | Hard | 2026-12-07 |
+| [3Sum Closest](02-two-pointers/16-3sum-closest/README.md) | Two Pointers | Medium | 2026-12-07 |
 
 ## Streak & Activity
 
@@ -72,7 +72,7 @@ pie showData
 | Current Streak | 7 days |
 | Longest Streak | 7 days |
 | Total Active Days | 7 |
-| Problems in Last 30 Days | 30 |
+| Problems in Last 30 Days | 31 |
 
 > Activity is based on the original Git addition date of each solution file, using Asia/Kolkata. Each problem contributes once. Workflow-generated commits are excluded.
 
@@ -83,7 +83,7 @@ xychart-beta
     title "Daily Solved Problems"
     x-axis ["11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08"]
     y-axis "Problems" 0 --> 7
-    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 4, 3, 5, 7, 4]
+    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 4, 3, 5, 7, 5]
 ```
 
 ---
