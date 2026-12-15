@@ -6,10 +6,10 @@
 
 | Metric | Count |
 |---|---:|
-| Easy | 17 (42.5%) |
-| Medium | 21 (52.5%) |
-| Hard | 2 (5.0%) |
-| **Total Solved** | **40** |
+| Easy | 18 (43.9%) |
+| Medium | 21 (51.2%) |
+| Hard | 2 (4.9%) |
+| **Total Solved** | **41** |
 
 ## Topic-wise Progress
 
@@ -21,7 +21,7 @@
 | Two Pointers | 14 | 40 | 35.0% | `███████░░░░░░░░░░░░░` |
 | Sliding Window | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 | Stack | 11 | 40 | 27.5% | `██████░░░░░░░░░░░░░░` |
-| Binary Search | 3 | 40 | 7.5% | `██░░░░░░░░░░░░░░░░░░` |
+| Binary Search | 4 | 40 | 10.0% | `██░░░░░░░░░░░░░░░░░░` |
 | Linked Lists | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 | Trees | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 | Heaps | 0 | 40 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -38,14 +38,14 @@
 
 | Difficulty | Problems | Distribution |
 |---|---:|---:|
-| Easy | 17 | 42.5% |
-| Medium | 21 | 52.5% |
-| Hard | 2 | 5.0% |
+| Easy | 18 | 43.9% |
+| Medium | 21 | 51.2% |
+| Hard | 2 | 4.9% |
 
 ```mermaid
 pie showData
     title "Solutions by Difficulty"
-    "Easy" : 17
+    "Easy" : 18
     "Medium" : 21
     "Hard" : 2
 ```
@@ -54,16 +54,16 @@ pie showData
 
 | Problem | Topic | Difficulty | Date |
 |---|---|---|---|
-| [Search Insert Position](05-binary-search/35-search-insert-position/README.md) | Binary Search | Easy | 2026-12-15 |
-| [Guess Number Higher or Lower](05-binary-search/374-guess-number-higher-or-lower/README.md) | Binary Search | Easy | 2026-12-15 |
 | [Binary Search](05-binary-search/704-binary-search/README.md) | Binary Search | Easy | 2026-12-15 |
+| [Guess Number Higher or Lower](05-binary-search/374-guess-number-higher-or-lower/README.md) | Binary Search | Easy | 2026-12-15 |
+| [Sqrt(x)](05-binary-search/69-sqrt(x)/README.md) | Binary Search | Easy | 2026-12-15 |
+| [Search Insert Position](05-binary-search/35-search-insert-position/README.md) | Binary Search | Easy | 2026-12-15 |
 | [Decode String](04-stack/394-decode-string/README.md) | Stack | Medium | 2026-12-14 |
 | [Online Stock Span](04-stack/901-online-stock-span/README.md) | Stack | Medium | 2026-12-14 |
-| [Asteroid Collision](04-stack/735-asteroid-collision/README.md) | Stack | Medium | 2026-12-14 |
 | [Simplify Path](04-stack/71-simplify-path/README.md) | Stack | Medium | 2026-12-14 |
 | [Evaluate Reverse Polish Notation](04-stack/150-evaluate-reverse-polish-notation/README.md) | Stack | Medium | 2026-12-14 |
 | [Daily Temperatures](04-stack/739-daily-temperatures/README.md) | Stack | Medium | 2026-12-14 |
-| [Baseball Game](04-stack/682-baseball-game/README.md) | Stack | Easy | 2026-12-08 |
+| [Asteroid Collision](04-stack/735-asteroid-collision/README.md) | Stack | Medium | 2026-12-14 |
 
 ## Streak & Activity
 
@@ -72,7 +72,7 @@ pie showData
 | Current Streak | 2 days |
 | Longest Streak | 7 days |
 | Total Active Days | 9 |
-| Problems in Last 30 Days | 40 |
+| Problems in Last 30 Days | 41 |
 
 > Activity is based on the original Git addition date of each solution file, using Asia/Kolkata. Each problem contributes once. Workflow-generated commits are excluded.
 
@@ -83,7 +83,7 @@ xychart-beta
     title "Daily Solved Problems"
     x-axis ["11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15"]
     y-axis "Problems" 0 --> 7
-    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 4, 3, 5, 7, 5, 0, 0, 0, 0, 0, 6, 3]
+    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 4, 3, 5, 7, 5, 0, 0, 0, 0, 0, 6, 4]
 ```
 
 ---
